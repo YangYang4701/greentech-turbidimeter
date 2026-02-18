@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "472843231225",
+    "project_id": "greentech-turbid-iot",
+    "storage_bucket": "greentech-turbid-iot.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:472843231225:android:24fc05408640161a1b2728",
+        "android_client_info": {
+          "package_name": "com.example.greentech_turbid_iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJJqVSvd_p1WqL1MzoDug9eleX4hF6cJk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
